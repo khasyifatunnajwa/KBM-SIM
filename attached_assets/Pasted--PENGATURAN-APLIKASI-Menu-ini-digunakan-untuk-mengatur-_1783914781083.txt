@@ -1,0 +1,267 @@
+⚙ PENGATURAN APLIKASI
+
+Menu ini digunakan untuk mengatur tampilan, kenyamanan penggunaan, serta preferensi aplikasi setiap pengguna. Pengaturan ini bersifat personal dan tidak memengaruhi pengguna lain.
+
+====================================================
+🎨 Tampilan
+====================================================
+
+☀ Mode Terang
+
+🌙 Mode Gelap
+
+🌓 Ikuti Pengaturan Sistem HP
+
+🎨 Warna Tema
+- Hijau (Default)
+- Biru
+- Ungu
+- Merah
+- Orange
+- Abu-abu
+
+📱 Mode Compact
+Menampilkan card, tabel, dan menu lebih rapat sehingga lebih banyak informasi terlihat dalam satu layar.
+
+☑ Aktif / Nonaktif
+
+====================================================
+🔠 Font & Tampilan Teks
+====================================================
+
+Ukuran Font
+Bisa diatur dengan cara geser (Kecil ke besar)) dan pilihan :
+
+- Sangat Kecil
+- Kecil
+- Sedang (Default)
+- Besar
+- Sangat Besar
+
+Jenis Font
+
+(Default aplikasi)
+
+Ketebalan Font
+
+- Normal
+- Sedikit Tebal
+
+Jarak Antar Baris
+
+- Rapat
+- Sedang
+- Lebar
+
+====================================================
+📋 Tampilan Dashboard
+====================================================
+
+Pengguna dapat memilih widget yang ingin ditampilkan.
+
+☑ Ringkasan Data
+
+☑ Jadwal Hari Ini
+
+☑ Pengumuman
+
+☑ Agenda
+
+☑ Statistik
+
+☑ Aktivitas Terbaru
+
+☑ Presensi Hari Ini
+
+Urutan widget dapat diubah dengan Drag & Drop.
+
+====================================================
+📑 Tabel
+====================================================
+
+Jumlah data per halaman
+
+10
+
+20
+
+50
+
+100
+
+Ukuran tabel
+
+Compact
+
+Normal
+
+Lebar
+
+Sticky Header
+
+☑ Aktif
+
+Nomor urut otomatis
+
+☑ Aktif
+
+====================================================
+🔔 Notifikasi
+====================================================
+
+Notifikasi Pengumuman
+
+☑ Aktif
+
+Notifikasi Jadwal Mengajar
+
+☑ Aktif
+
+Notifikasi KBM
+
+☑ Aktif
+
+Notifikasi Presensi
+
+☑ Aktif
+
+Notifikasi Nilai
+
+☑ Aktif
+
+Suara Notifikasi
+
+☑ Aktif
+
+Getar
+
+☑ Aktif
+
+====================================================
+📱 Tampilan Mobile
+====================================================
+
+Bottom Navigation
+
+☑ Aktif
+
+Mode Landscape
+
+☑ Aktif
+
+Sembunyikan Sidebar Otomatis
+
+☑ Aktif
+
+Ukuran Icon
+
+Kecil
+
+Sedang
+
+Besar
+
+====================================================
+⚡ Performa
+====================================================
+
+Mode Hemat Data
+
+Mengurangi penggunaan internet.
+
+☑ Aktif
+
+Mode Offline
+
+Menggunakan data cache ketika tidak ada internet.
+
+☑ Aktif
+
+Refresh Otomatis
+
+1 Menit
+
+5 Menit
+
+10 Menit
+
+Manual
+
+====================================================
+💾 Penyimpanan
+====================================================
+
+Lihat ukuran cache.
+
+Hapus cache.
+
+Sinkronisasi ulang data.
+
+Download data offline.
+
+====================================================
+🔒 Privasi & Keamanan
+====================================================
+
+Ubah Password
+
+Ganti PIN
+
+Login menggunakan Fingerprint
+
+Login menggunakan Face Unlock
+
+Logout dari semua perangkat
+
+Lihat perangkat yang sedang login
+
+====================================================
+♿ Aksesibilitas
+====================================================
+
+Ukuran tombol besar
+
+Kontras tinggi
+
+Animasi dikurangi
+
+Mode ramah lansia
+
+====================================================
+🎞 Animasi
+====================================================
+
+Animasi
+
+Cepat
+
+Normal
+
+Lambat
+
+Nonaktif
+
+====================================================
+ℹ Tentang Aplikasi
+====================================================
+
+Versi Aplikasi
+
+Versi Database
+
+Versi Build
+
+Riwayat Update
+
+Kebijakan Privasi
+
+Syarat Penggunaan
+
+Developer
+
+====================================================
+🔄 Reset
+====================================================
+
+Reset seluruh pengaturan ke default.
+Reset semua data ustaz pribadi
